@@ -1,5 +1,4 @@
-## KU - Polls
-Web application for conducting online polls and surveys.
+# KU - Polls Wiki
 ## Project Documents
 * [[Vision Statement]]
 * [[Requirements]]
