@@ -13,7 +13,7 @@ The list of choices shows his previous selection for the user that selects a pol
 
 ## Tasks
 
-See Project Board for Iteration 3.
+See [Project Board for Iteration 3.](https://github.com/RitoruX/ku-polls/projects/3)
 
 ## Evaluation Criteria
 
