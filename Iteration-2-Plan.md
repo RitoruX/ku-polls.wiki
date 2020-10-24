@@ -13,7 +13,7 @@ Visitors can navigate from the detail/result page to the polls index page easier
 
 ## Tasks
 
-See Project Board for Iteration 2.
+See [Project Board for Iteration 2](https://github.com/RitoruX/ku-polls/projects/2)
 
 ## Evaluation Criteria
 
